@@ -10,4 +10,6 @@ b) vojenskú službu alebo inú službu ustanovenú zákonom namiesto povinnej v
 
 c) službu vyžadovanú na základe zákona v prípade živelných pohrôm, nehôd alebo iného nebezpečenstva, ktoré ohrozuje životy, zdravie alebo značné majetkové hodnoty,
 
-d) konanie uložené zákonom na ochranu života, zdravia alebo práv iných.
+d) konanie uložené zákonom na ochranu života, zdravia alebo práv iných,
+
+e) menšie obecné služby na základe zákona.

@@ -1,3 +1,3 @@
 ## Čl. 108
 
-Vláda Slovenskej republiky je najvyšším orgánom výkonnej moci.
+Vláda Slovenskej republiky je vrcholným orgánom výkonnej moci.
