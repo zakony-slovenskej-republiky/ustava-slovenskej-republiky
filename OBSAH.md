@@ -184,6 +184,7 @@
 - [Čl. 152](článok-152.md)
 - [Čl. 153](článok-153.md)
 - [Čl. 154](článok-154.md)
+- [Čl. 154a](článok-154a.md)
 - [Čl. 155](článok-155.md)
 - [Čl. 156](článok-156.md)
 - [záver](ostatné/záver.md)

@@ -1,6 +1,6 @@
 ## Čl. 102
 
-Prezident
+(1) Prezident
 
 a) zastupuje Slovenskú republiku navonok, dojednáva a ratifikuje medzinárodné zmluvy. Dojednávanie tých medzinárodných zmlúv, na ktoré nie je potrebný súhlas Národnej rady Slovenskej republiky, môže preniesť na vládu Slovenskej republiky alebo so súhlasom vlády na jej jednotlivých členov,
 
@@ -8,7 +8,7 @@ b) prijíma a poveruje vyslancov,
 
 c) zvoláva ustanovujúcu schôdzu Národnej rady Slovenskej republiky,
 
-d) môže rozpustiť Národnú radu Slovenskej republiky, ak tri razy do šiestich mesiacov po voľbách nedôjde k schváleniu programového vyhlásenia vlády Slovenskej republiky. Prezident je povinný vypočuť stanovisko predsedu Národnej rady Slovenskej republiky. Nové voľby vyhlási predseda Národnej rady Slovenskej republiky do 30 dní,
+d) môže rozpustiť Národnú radu Slovenskej republiky, ak Národná rada Slovenskej republiky v lehote šiestich mesiacov od vymenovania vlády Slovenskej republiky neschválila jej programové vyhlásenie, ak sa Národná rada Slovenskej republiky neuzniesla do troch mesiacov o vládnom návrhu zákona, s ktorým vláda spojila vyslovenie dôvery, ak Národná rada Slovenskej republiky nebola dlhšie ako tri mesiace spôsobilá uznášať sa, hoci jej zasadanie nebolo prerušené a hoci bola v tom čase opakovane zvolávaná na schôdzu, alebo ak zasadanie Národnej rady Slovenskej republiky bolo prerušené na dlhší čas, ako dovoľuje ústava. Toto právo nemôže uplatniť počas posledných šiestich mesiacov svojho volebného obdobia. Prezident rozpustí Národnú radu Slovenskej republiky v prípade, ak v ľudovom hlasovaní o odvolaní prezidenta nebol prezident odvolaný.
 
 e) podpisuje zákony,
 
@@ -28,10 +28,10 @@ l) vyhlasuje výnimočný stav na základe ústavného zákona,
 
 m) vyhlasuje referendum,
 
-n) môže vrátiť Národnej rade Slovenskej republiky ústavné zákony a zákony s pripomienkami, a to v lehote do 15 dní po ich schválení,
+n) môže vrátiť Národnej rade Slovenskej republiky zákon s pripomienkami, a to v lehote do 15 dní od doručenia schváleného zákona,
 
 o) podáva Národnej rade Slovenskej republiky správy o stave Slovenskej republiky a o závažných politických otázkach,
 
-p) má právo byť prítomný na schôdzach Národnej rady Slovenskej republiky,
+p) má právo vyžadovať si od vlády Slovenskej republiky a od jej členov informácie potrebné na plnenie svojich úloh.
 
-r) má právo byť prítomný na schôdzach vlády Slovenskej republiky, predsedať jej a vyžadovať si od vlády alebo od jej členov správy.
+(2) Rozhodnutie prezidenta vydané podľa čl. 102 písm. b) a i), ak ide o udelenie amnestie, a podľa písmena j) je platné, ak ho podpíše predseda vlády Slovenskej republiky alebo príslušný minister; v týchto prípadoch za rozhodnutie prezidenta zodpovedá vláda Slovenskej republiky.
