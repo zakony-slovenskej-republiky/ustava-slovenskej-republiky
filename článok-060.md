@@ -1,0 +1,3 @@
+## Čl. 60
+
+Najvyšší kontrolný úrad Slovenskej republiky je nezávislý orgán vykonávajúci kontrolu hospodárenia s rozpočtovými prostriedkami, so štátnym majetkom, majetkovými právami a pohľadávkami štátu.

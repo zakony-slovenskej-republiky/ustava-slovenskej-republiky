@@ -1,0 +1,1 @@
+## Prvý oddiel · ZÁKLADNÉ USTANOVENIA

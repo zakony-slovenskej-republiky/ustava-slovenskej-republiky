@@ -1,0 +1,7 @@
+## Čl. 64
+
+(1) Základom územnej samosprávy je obec.
+
+(2) Obec je samostatný územný a správny celok Slovenskej republiky, združujúci osoby, ktoré majú na jej území trvalý pobyt.
+
+(3) Samosprávu vyšších územných celkov a jej orgány ustanoví zákon.

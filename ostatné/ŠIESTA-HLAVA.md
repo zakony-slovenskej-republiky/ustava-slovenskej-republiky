@@ -1,0 +1,1 @@
+## ŠIESTA HLAVA · VÝKONNÁ MOC

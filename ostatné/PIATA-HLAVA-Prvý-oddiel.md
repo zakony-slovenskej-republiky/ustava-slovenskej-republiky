@@ -1,0 +1,1 @@
+## Prvý oddiel · NÁRODNÁ RADA SLOVENSKEJ REPUBLIKY

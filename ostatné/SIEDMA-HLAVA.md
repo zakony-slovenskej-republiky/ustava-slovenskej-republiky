@@ -1,0 +1,1 @@
+## SIEDMA HLAVA · SÚDNA MOC

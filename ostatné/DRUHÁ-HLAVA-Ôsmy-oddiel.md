@@ -1,0 +1,1 @@
+## Ôsmy oddiel · SPOLOČNÉ USTANOVENIA K PRVEJ A DRUHEJ HLAVE

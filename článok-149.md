@@ -1,0 +1,3 @@
+## Čl. 149
+
+Prokuratúra Slovenskej republiky chráni práva a zákonom chránené záujmy fyzických a právnických osôb a štátu.

@@ -1,0 +1,1 @@
+## Druhý oddiel · VLÁDA SLOVENSKEJ REPUBLIKY

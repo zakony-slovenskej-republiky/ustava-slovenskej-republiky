@@ -1,0 +1,1 @@
+## Piaty oddiel · HOSPODÁRSKE, SOCIÁLNE A KULTÚRNE PRÁVA
