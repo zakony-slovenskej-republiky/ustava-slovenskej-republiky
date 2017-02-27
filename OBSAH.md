@@ -197,6 +197,7 @@
 - [Čl. 154b](článok-154b.md)
 - [Čl. 154c](článok-154c.md)
 - [Čl. 154d](článok-154d.md)
+- [Čl. 154e](článok-154e.md)
 - [Čl. 155](článok-155.md)
 - [Čl. 156](článok-156.md)
 - [záver](ostatné/záver.md)
