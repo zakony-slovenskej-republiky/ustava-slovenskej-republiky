@@ -1,6 +1,6 @@
 ## Čl. 36
 
-Zamestnanci majú právo na spravodlivé a uspokojujúce pracovné podmienky. Zákon im zabezpečuje najmä
+(1) Zamestnanci majú právo na spravodlivé a uspokojujúce pracovné podmienky. Zákon im zabezpečuje najmä
 
 a) právo na odmenu za vykonanú prácu, dostatočnú na to, aby im umožnila dôstojnú životnú úroveň,
 
@@ -15,3 +15,5 @@ e) primeraný odpočinok po práci,
 f) najkratšiu prípustnú dĺžku platenej dovolenky na zotavenie,
 
 g) právo na kolektívne vyjednávanie.
+
+(2) Každý zamestnanec má právo, aby jeho odmena za vykonanú prácu nebola nižšia ako minimálna mzda. Podrobnosti o úprave minimálnej mzdy ustanoví zákon.
