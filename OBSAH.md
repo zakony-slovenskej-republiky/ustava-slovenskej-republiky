@@ -204,6 +204,7 @@
 - [Čl. 154e](článok-154e.md)
 - [Čl. 154f](článok-154f.md)
 - [Čl. 154g](článok-154g.md)
+- [Čl. 154h](článok-154h.md)
 - [Čl. 155](článok-155.md)
 - [Čl. 156](článok-156.md)
 - [záver](ostatné/záver.md)

@@ -26,4 +26,6 @@ k) uznášať sa o vypovedaní vojny, ak je Slovenská republika napadnutá aleb
 
 l) vysloviť súhlas na vyslanie ozbrojených síl mimo územia Slovenskej republiky, ak nejde o prípad uvedený v čl. 119 písm. p),
 
-m) vysloviť súhlas s prítomnosťou zahraničných ozbrojených síl na území Slovenskej republiky.
+m) vysloviť súhlas s prítomnosťou zahraničných ozbrojených síl na území Slovenskej republiky,
+
+n) uznášať sa o návrhu na skrátenie volebného obdobia Národnej rady Slovenskej republiky.
