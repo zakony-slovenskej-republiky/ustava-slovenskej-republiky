@@ -68,6 +68,7 @@
 - [Ôsmy oddiel · SPOLOČNÉ USTANOVENIA K PRVEJ A DRUHEJ HLAVE](ostatné/DRUHÁ-HLAVA-Ôsmy-oddiel.md)
 - [Čl. 51](článok-051.md)
 - [Čl. 52](článok-052.md)
+- [Čl. 52a](článok-052a.md)
 - [Čl. 53](článok-053.md)
 - [Čl. 54](článok-054.md)
 - [TRETIA HLAVA](ostatné/TRETIA-HLAVA.md)

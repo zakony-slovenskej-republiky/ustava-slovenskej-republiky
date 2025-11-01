@@ -17,3 +17,5 @@ f) najkratšiu prípustnú dĺžku platenej dovolenky na zotavenie,
 g) právo na kolektívne vyjednávanie.
 
 (2) Každý zamestnanec má právo, aby jeho odmena za vykonanú prácu nebola nižšia ako minimálna mzda. Podrobnosti o úprave minimálnej mzdy ustanoví zákon.
+
+(3) Rovnosť medzi mužmi a ženami pri odmeňovaní za vykonanú prácu sa zaručuje.
